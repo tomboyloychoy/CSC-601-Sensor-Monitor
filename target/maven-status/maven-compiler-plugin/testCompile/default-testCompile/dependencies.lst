@@ -1,0 +1,14 @@
+classpath:C:\Users\NgaPC\Documents\Study\CSC 601 Advanced Programming\sensor-monitor\target\classes	8:922e28fbac2f93235a990cf953c6d03ec60c9d9a02b027f3de109482f03ba571
+classpath:C:\Users\NgaPC\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar	298435:1794630830327
+classpath:C:\Users\NgaPC\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar	19370:1794630830569
+classpath:C:\Users\NgaPC\.m2\repository\org\junit\jupiter\junit-jupiter\5.9.3\junit-jupiter-5.9.3.jar	6360:1793386051041
+classpath:C:\Users\NgaPC\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.3\junit-jupiter-api-5.9.3.jar	207763:1793386051112
+classpath:C:\Users\NgaPC\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar	7653:1793386051121
+classpath:C:\Users\NgaPC\.m2\repository\org\junit\platform\junit-platform-commons\1.9.3\junit-platform-commons-1.9.3.jar	102989:1793386051106
+classpath:C:\Users\NgaPC\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar	6806:1793386051126
+classpath:C:\Users\NgaPC\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.9.3\junit-jupiter-params-5.9.3.jar	579605:1793386051153
+classpath:C:\Users\NgaPC\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.3\junit-jupiter-engine-5.9.3.jar	246666:1793386051177
+classpath:C:\Users\NgaPC\.m2\repository\org\junit\platform\junit-platform-engine\1.9.3\junit-platform-engine-1.9.3.jar	189226:1793386051230
+classpath:C:\Users\NgaPC\.m2\repository\org\slf4j\slf4j-api\2.0.9\slf4j-api-2.0.9.jar	64579:1793935878404
+classpath:C:\Users\NgaPC\.m2\repository\ch\qos\logback\logback-classic\1.4.11\logback-classic-1.4.11.jar	282793:1793935878503
+classpath:C:\Users\NgaPC\.m2\repository\ch\qos\logback\logback-core\1.4.11\logback-core-1.4.11.jar	597931:1793935878533

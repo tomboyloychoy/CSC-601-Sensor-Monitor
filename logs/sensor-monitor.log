@@ -1,0 +1,28 @@
+2026-11-05 23:05:09.479 INFO  model.SensorDataProcessor - event=data_received sensorID=S1 value=25.0 timestamp=1793937909479
+2026-11-05 23:05:09.482 INFO  model.SensorDataProcessor - event=data_validated sensorID=S1 value=25.0
+2026-11-05 23:05:09.482 INFO  model.SensorDataProcessor - event=data_received sensorID=null value=25.0 timestamp=1793937909482
+2026-11-05 23:05:09.482 WARN  model.SensorDataProcessor - event=data_rejected sensorID=null reason=Sensor ID cannot be null or empty
+2026-11-05 23:05:09.482 INFO  model.SensorDataProcessor - event=data_received sensorID=S2 value=-5.0 timestamp=1793937909482
+2026-11-05 23:05:09.482 WARN  model.SensorDataProcessor - event=data_rejected sensorID=S2 reason=Value must be between 0 and 100
+2026-11-05 23:05:09.482 INFO  model.SensorDataProcessor - event=data_received sensorID=S3 value=25.0 timestamp=1793938009482
+2026-11-05 23:05:09.482 WARN  model.SensorDataProcessor - event=data_rejected sensorID=S3 reason=Timestamp must be greater than 0 and not in the future
+2026-11-05 23:05:09.482 INFO  model.SensorDataProcessor - event=data_received sensorID=EXCEPTION value=25.0 timestamp=1793937909482
+2026-11-05 23:05:09.482 INFO  model.SensorDataProcessor - event=data_validated sensorID=EXCEPTION value=25.0
+2026-11-05 23:05:09.482 ERROR model.SensorDataProcessor - event=processing_error sensorID=EXCEPTION message=Fake processing error
+java.lang.RuntimeException: Fake processing error
+	at model.SensorDataProcessor.processData(SensorDataProcessor.java:44)
+	at model.SensorDataProcessor.main(SensorDataProcessor.java:74)
+2026-11-05 23:05:24.371 INFO  model.SensorDataProcessor - event=data_received sensorID=S1 value=25.0 timestamp=1793937924371
+2026-11-05 23:05:24.374 INFO  model.SensorDataProcessor - event=data_validated sensorID=S1 value=25.0
+2026-11-05 23:05:24.374 INFO  model.SensorDataProcessor - event=data_received sensorID=null value=25.0 timestamp=1793937924374
+2026-11-05 23:05:24.374 WARN  model.SensorDataProcessor - event=data_rejected sensorID=null reason=Sensor ID cannot be null or empty
+2026-11-05 23:05:24.374 INFO  model.SensorDataProcessor - event=data_received sensorID=S2 value=-5.0 timestamp=1793937924374
+2026-11-05 23:05:24.374 WARN  model.SensorDataProcessor - event=data_rejected sensorID=S2 reason=Value must be between 0 and 100
+2026-11-05 23:05:24.375 INFO  model.SensorDataProcessor - event=data_received sensorID=S3 value=25.0 timestamp=1793938024375
+2026-11-05 23:05:24.375 WARN  model.SensorDataProcessor - event=data_rejected sensorID=S3 reason=Timestamp must be greater than 0 and not in the future
+2026-11-05 23:05:24.375 INFO  model.SensorDataProcessor - event=data_received sensorID=EXCEPTION value=25.0 timestamp=1793937924375
+2026-11-05 23:05:24.375 INFO  model.SensorDataProcessor - event=data_validated sensorID=EXCEPTION value=25.0
+2026-11-05 23:05:24.375 ERROR model.SensorDataProcessor - event=processing_error sensorID=EXCEPTION message=Fake processing error
+java.lang.RuntimeException: Fake processing error
+	at model.SensorDataProcessor.processData(SensorDataProcessor.java:44)
+	at model.SensorDataProcessor.main(SensorDataProcessor.java:74)

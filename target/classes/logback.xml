@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!-- Client logs -->
+    <appender name="CLIENT_FILE" class="ch.qos.logback.core.FileAppender">
+        <file>logs/client.log</file>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level %logger - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Gateway logs -->
+    <appender name="GATEWAY_FILE" class="ch.qos.logback.core.FileAppender">
+        <file>logs/gateway.log</file>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level %logger - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Fallback console output -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Logger configurations -->
+    <logger name="client" level="INFO" additivity="false">
+        <appender-ref ref="CLIENT_FILE" />
+        <appender-ref ref="CONSOLE" />
+    </logger>
+
+    <logger name="gateway" level="INFO" additivity="false">
+        <appender-ref ref="GATEWAY_FILE" />
+        <appender-ref ref="CONSOLE" />
+    </logger>
+
+    <root level="WARN">
+        <appender-ref ref="CONSOLE" />
+    </root>
+
+</configuration>
