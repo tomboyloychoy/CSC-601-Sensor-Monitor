@@ -96,7 +96,20 @@ public final class Events {
     /** Event: Acknowledgment received (response, roundTripMs) */
     public static final String ACK_RECEIVED = "ack_received";
 
-
+    // REST API events
+    //-----------------------
+    /** Event: REST API server started (port, timestamp) */
+    public static final String REST_API_STARTED = "rest_api_started";
+    /** Event: REST API server stopped (timestamp) */
+    public static final String REST_API_STOPPED = "rest_api_stopped";
+    /** Event: REST request received (method, path, timestamp) */
+    public static final String REST_REQUEST_RECEIVED = "rest_request_received";
+    /** Event: REST response sent successfully (method, path, status, timestamp) */
+    public static final String REST_RESPONSE_SENT = "rest_response_sent";
+    /** Event: REST API input validation failed (path, reason, timestamp) */
+    public static final String REST_VALIDATION_FAILED = "rest_validation_failed";
+    /** Event: REST API internal processing error (path, error, timestamp) */
+    public static final String REST_INTERNAL_ERROR = "rest_internal_error";
 
 
 

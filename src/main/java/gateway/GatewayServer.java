@@ -12,6 +12,7 @@ import java.net.UnknownHostException;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
+import gateway.api.RestServer;
 
 /**
  * GatewayServer
@@ -35,8 +36,15 @@ public class GatewayServer {
     private final HealthMonitor healthMonitor = new HealthMonitor();
     private static volatile boolean running = true;
 
+    private static final int REST_PORT = 8080;
+    private final RestServer restServer;
+
     // Server Configuration Details
     public static final int PORT = 9090;
+
+    public GatewayServer() {
+        restServer = new RestServer(REST_PORT);
+    }
 
     public static void main(String[] args) {
         new GatewayServer().startServer();
@@ -62,6 +70,14 @@ public class GatewayServer {
          *
          * Catch IOException -> log processing error with message and trace
          * */
+
+        try {
+            restServer.start();
+        } catch (Exception e) {
+            logger.error("event={} message={}", Events.SERVER_ERROR, e.getMessage(), e);
+        }
+
+
         String serverIp = "0.0.0.0";
         try (ServerSocket serverSocket = new ServerSocket(PORT)) {
             try {
@@ -91,6 +107,13 @@ public class GatewayServer {
             logger.info("event={} message=Server shutting down gracefully", Events.SHUTDOWN_INITIATED);
             running = false;
             healthMonitor.stopHealthCheck();
+
+            try {
+                restServer.stop();
+            } catch (Exception e) {
+                logger.error("event={} message=Failed to stop REST server", Events.PROCESSING_ERROR, e);
+            }
+
             // TODO:
             // use try-catch
             // call executor’s shutdown

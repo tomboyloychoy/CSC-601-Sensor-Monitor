@@ -27,3 +27,68 @@
 2026-12-09 11:54:41.651 INFO  gateway.HealthMonitor - event=active_sensors count=0 sensorIds=[] timestamp=1796835281650
 2026-12-09 11:54:41.651 INFO  gateway.HealthMonitor - event=variance_partition stable_count=3 high_variance_count=0 timestamp=1796835281650
 2026-12-09 11:54:41.653 INFO  gateway.HealthMonitor - event=health_snapshot total_sensors=3 total_readings=5 system_average=25.0 timestamp=1796835281650
+2026-12-09 14:38:13.935 INFO  gateway.HealthMonitor - event=health_monitor_started interval_seconds=15 timestamp=1796845093935
+2026-12-09 14:38:28.937 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-3 count=2 min=39.0 max=98.0 average=68.5 timestamp=1796845108936
+2026-12-09 14:38:28.937 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-4 count=2 min=18.0 max=72.0 average=45.0 timestamp=1796845108936
+2026-12-09 14:38:28.938 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-5 count=2 min=1.0 max=64.0 average=32.5 timestamp=1796845108936
+2026-12-09 14:38:28.938 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-1 count=2 min=43.0 max=98.0 average=70.5 timestamp=1796845108936
+2026-12-09 14:38:28.938 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-2 count=2 min=57.0 max=57.0 average=57.0 timestamp=1796845108936
+2026-12-09 14:38:28.942 INFO  gateway.HealthMonitor - event=highest_average_sensor sensorId=SENSOR-1 average=70.5 timestamp=1796845108936
+2026-12-09 14:38:28.954 INFO  gateway.HealthMonitor - event=active_sensors count=0 sensorIds=[] timestamp=1796845108936
+2026-12-09 14:38:28.955 INFO  gateway.HealthMonitor - event=variance_partition stable_count=1 high_variance_count=4 timestamp=1796845108936
+2026-12-09 14:38:28.959 INFO  gateway.HealthMonitor - event=health_snapshot total_sensors=5 total_readings=10 system_average=54.7 timestamp=1796845108936
+2026-12-09 14:38:43.936 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-3 count=5 min=11.0 max=98.0 average=51.0 timestamp=1796845123936
+2026-12-09 14:38:43.936 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-4 count=5 min=9.0 max=72.0 average=26.4 timestamp=1796845123936
+2026-12-09 14:38:43.936 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-5 count=5 min=1.0 max=64.0 average=25.6 timestamp=1796845123936
+2026-12-09 14:38:43.936 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-1 count=5 min=7.0 max=98.0 average=45.6 timestamp=1796845123936
+2026-12-09 14:38:43.936 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-2 count=5 min=11.0 max=97.0 average=59.2 timestamp=1796845123936
+2026-12-09 14:38:43.936 INFO  gateway.HealthMonitor - event=highest_average_sensor sensorId=SENSOR-2 average=59.2 timestamp=1796845123936
+2026-12-09 14:38:43.936 INFO  gateway.HealthMonitor - event=active_sensors count=5 sensorIds=[SENSOR-3, SENSOR-4, SENSOR-5, SENSOR-1, SENSOR-2] timestamp=1796845123936
+2026-12-09 14:38:43.937 INFO  gateway.HealthMonitor - event=variance_partition stable_count=0 high_variance_count=5 timestamp=1796845123936
+2026-12-09 14:38:43.937 INFO  gateway.HealthMonitor - event=health_snapshot total_sensors=5 total_readings=25 system_average=41.56 timestamp=1796845123936
+2026-12-09 14:38:52.831 INFO  gateway.HealthMonitor - event=health_monitor_stopped timestamp=1796845132831
+2026-12-09 14:38:52.831 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-3 count=5 min=11.0 max=98.0 average=51.0 timestamp=1796845132831
+2026-12-09 14:38:52.831 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-4 count=5 min=9.0 max=72.0 average=26.4 timestamp=1796845132831
+2026-12-09 14:38:52.831 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-5 count=5 min=1.0 max=64.0 average=25.6 timestamp=1796845132831
+2026-12-09 14:38:52.831 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-1 count=5 min=7.0 max=98.0 average=45.6 timestamp=1796845132831
+2026-12-09 14:38:52.831 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-2 count=5 min=11.0 max=97.0 average=59.2 timestamp=1796845132831
+2026-12-09 14:38:52.832 INFO  gateway.HealthMonitor - event=highest_average_sensor sensorId=SENSOR-2 average=59.2 timestamp=1796845132831
+2026-12-09 14:38:52.832 INFO  gateway.HealthMonitor - event=active_sensors count=5 sensorIds=[SENSOR-3, SENSOR-4, SENSOR-5, SENSOR-1, SENSOR-2] timestamp=1796845132831
+2026-12-09 14:38:52.832 INFO  gateway.HealthMonitor - event=variance_partition stable_count=0 high_variance_count=5 timestamp=1796845132831
+2026-12-09 14:38:52.832 INFO  gateway.HealthMonitor - event=health_snapshot total_sensors=5 total_readings=25 system_average=41.56 timestamp=1796845132831
+2026-12-09 14:39:37.687 INFO  gateway.HealthMonitor - event=health_monitor_started interval_seconds=15 timestamp=1796845177687
+2026-12-09 14:39:52.689 INFO  gateway.HealthMonitor - event=health_snapshot status=no_data timestamp=1796845192689
+2026-12-09 14:40:07.689 INFO  gateway.HealthMonitor - event=health_snapshot status=no_data timestamp=1796845207689
+2026-12-09 14:40:22.689 INFO  gateway.HealthMonitor - event=health_snapshot status=no_data timestamp=1796845222689
+2026-12-09 14:40:37.688 INFO  gateway.HealthMonitor - event=health_snapshot status=no_data timestamp=1796845237688
+2026-12-09 14:40:52.688 INFO  gateway.HealthMonitor - event=health_snapshot status=no_data timestamp=1796845252688
+2026-12-09 14:41:07.689 INFO  gateway.HealthMonitor - event=health_snapshot status=no_data timestamp=1796845267689
+2026-12-09 14:41:22.688 INFO  gateway.HealthMonitor - event=health_snapshot status=no_data timestamp=1796845282688
+2026-12-09 14:41:37.690 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-3 count=5 min=8.0 max=77.0 average=42.4 timestamp=1796845297690
+2026-12-09 14:41:37.690 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-4 count=5 min=22.0 max=75.0 average=41.2 timestamp=1796845297690
+2026-12-09 14:41:37.691 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-5 count=5 min=7.0 max=84.0 average=39.0 timestamp=1796845297690
+2026-12-09 14:41:37.691 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-1 count=5 min=3.0 max=79.0 average=32.2 timestamp=1796845297690
+2026-12-09 14:41:37.691 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-2 count=5 min=39.0 max=90.0 average=71.0 timestamp=1796845297690
+2026-12-09 14:41:37.691 INFO  gateway.HealthMonitor - event=highest_average_sensor sensorId=SENSOR-2 average=71.0 timestamp=1796845297690
+2026-12-09 14:41:37.691 INFO  gateway.HealthMonitor - event=active_sensors count=5 sensorIds=[SENSOR-3, SENSOR-4, SENSOR-5, SENSOR-1, SENSOR-2] timestamp=1796845297690
+2026-12-09 14:41:37.691 INFO  gateway.HealthMonitor - event=variance_partition stable_count=0 high_variance_count=5 timestamp=1796845297690
+2026-12-09 14:41:37.692 INFO  gateway.HealthMonitor - event=health_snapshot total_sensors=5 total_readings=25 system_average=45.160000000000004 timestamp=1796845297690
+2026-12-09 14:41:52.690 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-3 count=5 min=8.0 max=77.0 average=42.4 timestamp=1796845312690
+2026-12-09 14:41:52.690 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-4 count=5 min=22.0 max=75.0 average=41.2 timestamp=1796845312690
+2026-12-09 14:41:52.690 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-5 count=5 min=7.0 max=84.0 average=39.0 timestamp=1796845312690
+2026-12-09 14:41:52.690 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-1 count=5 min=3.0 max=79.0 average=32.2 timestamp=1796845312690
+2026-12-09 14:41:52.690 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-2 count=5 min=39.0 max=90.0 average=71.0 timestamp=1796845312690
+2026-12-09 14:41:52.690 INFO  gateway.HealthMonitor - event=highest_average_sensor sensorId=SENSOR-2 average=71.0 timestamp=1796845312690
+2026-12-09 14:41:52.690 INFO  gateway.HealthMonitor - event=active_sensors count=5 sensorIds=[SENSOR-3, SENSOR-4, SENSOR-5, SENSOR-1, SENSOR-2] timestamp=1796845312690
+2026-12-09 14:41:52.691 INFO  gateway.HealthMonitor - event=variance_partition stable_count=0 high_variance_count=5 timestamp=1796845312690
+2026-12-09 14:41:52.691 INFO  gateway.HealthMonitor - event=health_snapshot total_sensors=5 total_readings=25 system_average=45.160000000000004 timestamp=1796845312690
+2026-12-09 14:41:57.947 INFO  gateway.HealthMonitor - event=health_monitor_stopped timestamp=1796845317947
+2026-12-09 14:41:57.948 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-3 count=5 min=8.0 max=77.0 average=42.4 timestamp=1796845317948
+2026-12-09 14:41:57.948 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-4 count=5 min=22.0 max=75.0 average=41.2 timestamp=1796845317948
+2026-12-09 14:41:57.948 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-5 count=5 min=7.0 max=84.0 average=39.0 timestamp=1796845317948
+2026-12-09 14:41:57.948 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-1 count=5 min=3.0 max=79.0 average=32.2 timestamp=1796845317948
+2026-12-09 14:41:57.948 INFO  gateway.HealthMonitor - event=sensor_statistics sensorId=SENSOR-2 count=5 min=39.0 max=90.0 average=71.0 timestamp=1796845317948
+2026-12-09 14:41:57.948 INFO  gateway.HealthMonitor - event=highest_average_sensor sensorId=SENSOR-2 average=71.0 timestamp=1796845317948
+2026-12-09 14:41:57.948 INFO  gateway.HealthMonitor - event=active_sensors count=5 sensorIds=[SENSOR-3, SENSOR-4, SENSOR-5, SENSOR-1, SENSOR-2] timestamp=1796845317948
+2026-12-09 14:41:57.948 INFO  gateway.HealthMonitor - event=variance_partition stable_count=0 high_variance_count=5 timestamp=1796845317948
+2026-12-09 14:41:57.948 INFO  gateway.HealthMonitor - event=health_snapshot total_sensors=5 total_readings=25 system_average=45.160000000000004 timestamp=1796845317948

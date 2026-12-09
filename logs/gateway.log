@@ -160,3 +160,309 @@
 2026-12-09 11:54:41.633 INFO  gateway.GatewayHandler - event=connection_closed ip=127.0.0.1 port=55035 duration=19ms
 2026-12-09 11:54:41.649 INFO  gateway.GatewayServer - event=shutdown_initiated message=Server shutting down gracefully
 2026-12-09 11:54:41.653 INFO  gateway.GatewayServer - event=shutdown_complete message=All tasks terminated
+2026-12-09 14:38:13.934 INFO  gateway.GatewayServer - event=server_started ip=192.168.0.62 port=9090 timestamp=1796845093934
+2026-12-09 14:38:27.505 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55283 timestamp=1796845107505
+2026-12-09 14:38:27.506 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55280 timestamp=1796845107506
+2026-12-09 14:38:27.508 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55283 timestamp=2026-12-09T19:38:27.506480500Z
+2026-12-09 14:38:27.509 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55281 timestamp=1796845107509
+2026-12-09 14:38:27.509 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55280 timestamp=2026-12-09T19:38:27.509481500Z
+2026-12-09 14:38:27.510 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55282 timestamp=1796845107510
+2026-12-09 14:38:27.510 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55281 timestamp=2026-12-09T19:38:27.510482400Z
+2026-12-09 14:38:27.510 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55279 timestamp=1796845107510
+2026-12-09 14:38:27.510 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55282 timestamp=2026-12-09T19:38:27.510482400Z
+2026-12-09 14:38:27.510 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55279 timestamp=2026-12-09T19:38:27.510482400Z
+2026-12-09 14:38:27.521 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=72.0 timestamp=1796845107502
+2026-12-09 14:38:27.521 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=39.0 timestamp=1796845107502
+2026-12-09 14:38:27.521 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=57.0 timestamp=1796845107502
+2026-12-09 14:38:27.521 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=98.0 timestamp=1796845107502
+2026-12-09 14:38:27.521 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=64.0 timestamp=1796845107502
+2026-12-09 14:38:27.528 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=72.0
+2026-12-09 14:38:27.528 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=39.0
+2026-12-09 14:38:27.528 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=98.0
+2026-12-09 14:38:27.528 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=64.0
+2026-12-09 14:38:27.528 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=57.0
+2026-12-09 14:38:27.529 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=72.0
+2026-12-09 14:38:27.529 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=39.0
+2026-12-09 14:38:27.529 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=98.0
+2026-12-09 14:38:27.529 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=57.0
+2026-12-09 14:38:27.529 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=64.0
+2026-12-09 14:38:27.530 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55280 duration=20ms
+2026-12-09 14:38:27.530 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55282 duration=19ms
+2026-12-09 14:38:27.530 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55279 duration=19ms
+2026-12-09 14:38:27.530 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55283 duration=24ms
+2026-12-09 14:38:27.530 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55281 duration=19ms
+2026-12-09 14:38:28.532 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55286 timestamp=1796845108532
+2026-12-09 14:38:28.532 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55285 timestamp=1796845108532
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55286 timestamp=2026-12-09T19:38:28.533275900Z
+2026-12-09 14:38:28.533 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55287 timestamp=1796845108533
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55285 timestamp=2026-12-09T19:38:28.533275900Z
+2026-12-09 14:38:28.533 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55288 timestamp=1796845108533
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55287 timestamp=2026-12-09T19:38:28.533275900Z
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=18.0 timestamp=1796845108531
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=1.0 timestamp=1796845108531
+2026-12-09 14:38:28.533 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55289 timestamp=1796845108533
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=43.0 timestamp=1796845108532
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55288 timestamp=2026-12-09T19:38:28.533275900Z
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=1.0
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=18.0
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=43.0
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=1.0
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=43.0
+2026-12-09 14:38:28.533 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=18.0
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55289 timestamp=2026-12-09T19:38:28.534274800Z
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=57.0 timestamp=1796845108532
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55286 duration=0ms
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55287 duration=0ms
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55285 duration=0ms
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=57.0
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=98.0 timestamp=1796845108532
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=57.0
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=98.0
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55288 duration=0ms
+2026-12-09 14:38:28.534 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=98.0
+2026-12-09 14:38:28.535 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55289 duration=0ms
+2026-12-09 14:38:29.535 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55290 timestamp=1796845109535
+2026-12-09 14:38:29.537 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55291 timestamp=1796845109537
+2026-12-09 14:38:29.537 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55292 timestamp=1796845109537
+2026-12-09 14:38:29.537 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55290 timestamp=2026-12-09T19:38:29.537453Z
+2026-12-09 14:38:29.537 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55294 timestamp=1796845109537
+2026-12-09 14:38:29.537 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55291 timestamp=2026-12-09T19:38:29.537453Z
+2026-12-09 14:38:29.537 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55292 timestamp=2026-12-09T19:38:29.537453Z
+2026-12-09 14:38:29.538 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55293 timestamp=1796845109538
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=23.0 timestamp=1796845109535
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55294 timestamp=2026-12-09T19:38:29.538453Z
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55293 timestamp=2026-12-09T19:38:29.538453Z
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=60.0 timestamp=1796845109536
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=23.0
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=97.0 timestamp=1796845109535
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=60.0
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=23.0
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=60.0
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=73.0 timestamp=1796845109535
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=1.0 timestamp=1796845109535
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=97.0
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55292 duration=1ms
+2026-12-09 14:38:29.538 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55291 duration=1ms
+2026-12-09 14:38:29.539 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=97.0
+2026-12-09 14:38:29.539 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=73.0
+2026-12-09 14:38:29.539 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=1.0
+2026-12-09 14:38:29.539 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=73.0
+2026-12-09 14:38:29.539 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55290 duration=1ms
+2026-12-09 14:38:29.539 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55293 duration=0ms
+2026-12-09 14:38:29.539 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=1.0
+2026-12-09 14:38:29.539 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55294 duration=0ms
+2026-12-09 14:38:30.539 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55295 timestamp=1796845110539
+2026-12-09 14:38:30.542 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55296 timestamp=1796845110542
+2026-12-09 14:38:30.542 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55297 timestamp=1796845110542
+2026-12-09 14:38:30.543 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55298 timestamp=1796845110543
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55296 timestamp=2026-12-09T19:38:30.542966Z
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55295 timestamp=2026-12-09T19:38:30.543964500Z
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55297 timestamp=2026-12-09T19:38:30.543964500Z
+2026-12-09 14:38:30.543 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55299 timestamp=1796845110543
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55298 timestamp=2026-12-09T19:38:30.543964500Z
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=7.0 timestamp=1796845110539
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=9.0 timestamp=1796845110539
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=15.0 timestamp=1796845110540
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=7.0
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=11.0 timestamp=1796845110539
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=9.0
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=7.0
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55299 timestamp=2026-12-09T19:38:30.543964500Z
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=15.0
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=11.0
+2026-12-09 14:38:30.543 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=9.0
+2026-12-09 14:38:30.544 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=74.0 timestamp=1796845110539
+2026-12-09 14:38:30.544 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=15.0
+2026-12-09 14:38:30.544 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55296 duration=1ms
+2026-12-09 14:38:30.544 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=74.0
+2026-12-09 14:38:30.544 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=11.0
+2026-12-09 14:38:30.544 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55297 duration=1ms
+2026-12-09 14:38:30.544 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55295 duration=1ms
+2026-12-09 14:38:30.544 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=74.0
+2026-12-09 14:38:30.545 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55298 duration=2ms
+2026-12-09 14:38:30.545 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55299 duration=2ms
+2026-12-09 14:38:31.545 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55301 timestamp=1796845111545
+2026-12-09 14:38:31.546 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55300 timestamp=1796845111546
+2026-12-09 14:38:31.546 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55302 timestamp=1796845111546
+2026-12-09 14:38:31.546 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55303 timestamp=1796845111546
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55300 timestamp=2026-12-09T19:38:31.546942500Z
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55301 timestamp=2026-12-09T19:38:31.546942500Z
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55302 timestamp=2026-12-09T19:38:31.546942500Z
+2026-12-09 14:38:31.546 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=55304 timestamp=1796845111546
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55303 timestamp=2026-12-09T19:38:31.546942500Z
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=47.0 timestamp=1796845111545
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=10.0 timestamp=1796845111545
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=7.0 timestamp=1796845111545
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=47.0 timestamp=1796845111546
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=7.0
+2026-12-09 14:38:31.546 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=47.0
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=47.0
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=7.0
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=10.0
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=47.0
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=55304 timestamp=2026-12-09T19:38:31.546942500Z
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55302 duration=0ms
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55300 duration=0ms
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=47.0
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=10.0
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=11.0 timestamp=1796845111546
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55301 duration=0ms
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55303 duration=0ms
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=11.0
+2026-12-09 14:38:31.547 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=11.0
+2026-12-09 14:38:31.548 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=55304 duration=1ms
+2026-12-09 14:38:52.831 INFO  gateway.GatewayServer - event=shutdown_initiated message=Server shutting down gracefully
+2026-12-09 14:38:52.841 INFO  gateway.GatewayServer - event=shutdown_complete message=All tasks terminated
+2026-12-09 14:39:37.687 INFO  gateway.GatewayServer - event=server_started ip=192.168.0.62 port=9090 timestamp=1796845177687
+2026-12-09 14:41:24.723 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61062 timestamp=1796845284723
+2026-12-09 14:41:24.723 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61064 timestamp=1796845284723
+2026-12-09 14:41:24.723 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61062 timestamp=2026-12-09T19:41:24.723098Z
+2026-12-09 14:41:24.723 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61063 timestamp=1796845284723
+2026-12-09 14:41:24.724 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61064 timestamp=2026-12-09T19:41:24.724098400Z
+2026-12-09 14:41:24.724 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61066 timestamp=1796845284724
+2026-12-09 14:41:24.724 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61065 timestamp=1796845284724
+2026-12-09 14:41:24.724 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61066 timestamp=2026-12-09T19:41:24.724098400Z
+2026-12-09 14:41:24.724 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61063 timestamp=2026-12-09T19:41:24.724098400Z
+2026-12-09 14:41:24.724 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61065 timestamp=2026-12-09T19:41:24.724098400Z
+2026-12-09 14:41:24.737 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=7.0 timestamp=1796845284720
+2026-12-09 14:41:24.737 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=11.0 timestamp=1796845284720
+2026-12-09 14:41:24.737 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=41.0 timestamp=1796845284720
+2026-12-09 14:41:24.737 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=44.0 timestamp=1796845284720
+2026-12-09 14:41:24.737 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=76.0 timestamp=1796845284720
+2026-12-09 14:41:24.743 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=41.0
+2026-12-09 14:41:24.743 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=11.0
+2026-12-09 14:41:24.743 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=7.0
+2026-12-09 14:41:24.743 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=76.0
+2026-12-09 14:41:24.743 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=44.0
+2026-12-09 14:41:24.744 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=41.0
+2026-12-09 14:41:24.744 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=11.0
+2026-12-09 14:41:24.744 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=76.0
+2026-12-09 14:41:24.744 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=44.0
+2026-12-09 14:41:24.744 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=7.0
+2026-12-09 14:41:24.744 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61063 duration=20ms
+2026-12-09 14:41:24.744 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61064 duration=20ms
+2026-12-09 14:41:24.745 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61065 duration=20ms
+2026-12-09 14:41:24.745 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61062 duration=22ms
+2026-12-09 14:41:24.745 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61066 duration=20ms
+2026-12-09 14:41:25.747 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61069 timestamp=1796845285747
+2026-12-09 14:41:25.750 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61070 timestamp=1796845285750
+2026-12-09 14:41:25.750 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61068 timestamp=1796845285750
+2026-12-09 14:41:25.750 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61070 timestamp=2026-12-09T19:41:25.750118900Z
+2026-12-09 14:41:25.750 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61071 timestamp=1796845285750
+2026-12-09 14:41:25.750 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61069 timestamp=2026-12-09T19:41:25.750118900Z
+2026-12-09 14:41:25.750 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61068 timestamp=2026-12-09T19:41:25.750118900Z
+2026-12-09 14:41:25.750 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=61072 timestamp=1796845285750
+2026-12-09 14:41:25.750 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61071 timestamp=2026-12-09T19:41:25.750118900Z
+2026-12-09 14:41:25.750 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=79.0 timestamp=1796845285747
+2026-12-09 14:41:25.750 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=8.0 timestamp=1796845285747
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=79.0
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=61072 timestamp=2026-12-09T19:41:25.751118300Z
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=90.0 timestamp=1796845285747
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=46.0 timestamp=1796845285747
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=8.0
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=79.0
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=40.0 timestamp=1796845285747
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61069 duration=0ms
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=40.0
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=46.0
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=40.0
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=46.0
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=90.0
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=90.0
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61072 duration=0ms
+2026-12-09 14:41:25.751 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=8.0
+2026-12-09 14:41:25.752 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61070 duration=2ms
+2026-12-09 14:41:25.752 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61071 duration=2ms
+2026-12-09 14:41:25.752 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=61068 duration=2ms
+2026-12-09 14:41:26.752 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49337 timestamp=1796845286752
+2026-12-09 14:41:26.754 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49338 timestamp=1796845286754
+2026-12-09 14:41:26.754 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49339 timestamp=1796845286754
+2026-12-09 14:41:26.755 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49337 timestamp=2026-12-09T19:41:26.755461200Z
+2026-12-09 14:41:26.755 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49338 timestamp=2026-12-09T19:41:26.755461200Z
+2026-12-09 14:41:26.755 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49340 timestamp=1796845286755
+2026-12-09 14:41:26.755 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49339 timestamp=2026-12-09T19:41:26.755461200Z
+2026-12-09 14:41:26.755 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=22.0 timestamp=1796845286752
+2026-12-09 14:41:26.755 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=77.0 timestamp=1796845286752
+2026-12-09 14:41:26.755 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49341 timestamp=1796845286755
+2026-12-09 14:41:26.755 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=77.0
+2026-12-09 14:41:26.755 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=34.0 timestamp=1796845286752
+2026-12-09 14:41:26.755 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=22.0
+2026-12-09 14:41:26.756 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=77.0
+2026-12-09 14:41:26.756 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49340 timestamp=2026-12-09T19:41:26.756461600Z
+2026-12-09 14:41:26.756 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=34.0
+2026-12-09 14:41:26.756 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=22.0
+2026-12-09 14:41:26.756 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49338 duration=1ms
+2026-12-09 14:41:26.756 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=25.0 timestamp=1796845286753
+2026-12-09 14:41:26.756 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49341 timestamp=2026-12-09T19:41:26.756461600Z
+2026-12-09 14:41:26.756 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=34.0
+2026-12-09 14:41:26.756 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49337 duration=1ms
+2026-12-09 14:41:26.757 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=25.0
+2026-12-09 14:41:26.757 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49339 duration=2ms
+2026-12-09 14:41:26.757 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=90.0 timestamp=1796845286753
+2026-12-09 14:41:26.757 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=25.0
+2026-12-09 14:41:26.758 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=90.0
+2026-12-09 14:41:26.758 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=90.0
+2026-12-09 14:41:26.759 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49341 duration=2ms
+2026-12-09 14:41:26.761 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49340 duration=4ms
+2026-12-09 14:41:27.758 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49342 timestamp=1796845287758
+2026-12-09 14:41:27.760 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49344 timestamp=1796845287760
+2026-12-09 14:41:27.761 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49343 timestamp=1796845287761
+2026-12-09 14:41:27.761 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49342 timestamp=2026-12-09T19:41:27.761466700Z
+2026-12-09 14:41:27.761 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49345 timestamp=1796845287761
+2026-12-09 14:41:27.761 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49344 timestamp=2026-12-09T19:41:27.761466700Z
+2026-12-09 14:41:27.761 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49343 timestamp=2026-12-09T19:41:27.761466700Z
+2026-12-09 14:41:27.761 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=28.0 timestamp=1796845287758
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=21.0 timestamp=1796845287759
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49345 timestamp=2026-12-09T19:41:27.762466500Z
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=3.0 timestamp=1796845287759
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=28.0
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=21.0
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=21.0
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=39.0 timestamp=1796845287760
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=3.0
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=28.0
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49344 duration=0ms
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=39.0
+2026-12-09 14:41:27.762 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=3.0
+2026-12-09 14:41:27.763 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49346 timestamp=1796845287763
+2026-12-09 14:41:27.763 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49343 duration=2ms
+2026-12-09 14:41:27.763 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49342 duration=2ms
+2026-12-09 14:41:27.763 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=39.0
+2026-12-09 14:41:27.764 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49345 duration=2ms
+2026-12-09 14:41:27.764 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49346 timestamp=2026-12-09T19:41:27.764466600Z
+2026-12-09 14:41:27.764 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=84.0 timestamp=1796845287763
+2026-12-09 14:41:27.764 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=84.0
+2026-12-09 14:41:27.764 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=84.0
+2026-12-09 14:41:27.765 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49346 duration=0ms
+2026-12-09 14:41:28.764 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49347 timestamp=1796845288764
+2026-12-09 14:41:28.765 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49348 timestamp=1796845288765
+2026-12-09 14:41:28.765 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49351 timestamp=1796845288765
+2026-12-09 14:41:28.765 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49347 timestamp=2026-12-09T19:41:28.765769800Z
+2026-12-09 14:41:28.765 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49350 timestamp=1796845288765
+2026-12-09 14:41:28.765 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49348 timestamp=2026-12-09T19:41:28.765769800Z
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49351 timestamp=2026-12-09T19:41:28.766769600Z
+2026-12-09 14:41:28.766 INFO  gateway.GatewayServer - event=connection_accepted ip=192.168.0.62 port=49349 timestamp=1796845288766
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49350 timestamp=2026-12-09T19:41:28.766769600Z
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-3 value=62.0 timestamp=1796845288764
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-2 value=60.0 timestamp=1796845288764
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-4 value=75.0 timestamp=1796845288765
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-3 value=62.0
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-5 value=33.0 timestamp=1796845288765
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-2 value=60.0
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-4 value=75.0
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=connection_opened ip=192.168.0.62 port=49349 timestamp=2026-12-09T19:41:28.766769600Z
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-3 value=62.0
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-5 value=33.0
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-2 value=60.0
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_received sensorId=SENSOR-1 value=34.0 timestamp=1796845288765
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-4 value=75.0
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_validated sensorId=SENSOR-1 value=34.0
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49347 duration=0ms
+2026-12-09 14:41:28.766 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-5 value=33.0
+2026-12-09 14:41:28.767 INFO  gateway.GatewayHandler - event=data_aggregated sensorId=SENSOR-1 value=34.0
+2026-12-09 14:41:28.767 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49348 duration=1ms
+2026-12-09 14:41:28.767 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49351 duration=0ms
+2026-12-09 14:41:28.767 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49349 duration=0ms
+2026-12-09 14:41:28.767 INFO  gateway.GatewayHandler - event=connection_closed ip=192.168.0.62 port=49350 duration=0ms
+2026-12-09 14:41:57.947 INFO  gateway.GatewayServer - event=shutdown_initiated message=Server shutting down gracefully
+2026-12-09 14:41:57.957 INFO  gateway.GatewayServer - event=shutdown_complete message=All tasks terminated

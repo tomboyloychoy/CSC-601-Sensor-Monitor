@@ -32,6 +32,15 @@
         </encoder>
     </appender>
 
+    <!-- Rest Server logs -->
+    <appender name="REST_FILE" class="ch.qos.logback.core.FileAppender">
+        <file>logs/rest.log</file>
+        <append>true</append>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level %logger - %msg%n</pattern>
+        </encoder>
+    </appender>
+
     <!-- Logger configurations -->
     <logger name="client" level="INFO" additivity="false">
         <appender-ref ref="CLIENT_FILE" />
@@ -47,6 +56,10 @@
         <appender-ref ref="HEALTHMONITOR_FILE"/>
         <appender-ref ref="CONSOLE"/>
     </logger>   
+    <logger name="gateway.api" level="INFO" additivity="false">
+        <appender-ref ref="REST_FILE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
     <root level="WARN">
         <appender-ref ref="CONSOLE" />
     </root>

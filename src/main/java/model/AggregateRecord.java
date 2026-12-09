@@ -1,4 +1,6 @@
 package model;
+import java.util.LinkedHashMap;
+import java.util.Map;
 import java.util.Objects;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.DoubleAdder;
@@ -64,5 +66,22 @@ public class AggregateRecord {
             ", max=" + getMax() +
             ", avg=" + getAverage() +
             '}';
+    }
+
+        /**
+     * Converts this AggregateRecord into a simple Map for JSON serialization.
+     * This is necessary to correctly extract values from internal concurrency
+     * objects (DoubleAdder, AtomicInteger) and include calculated fields (average).
+     * * @return A map containing all relevant aggregate data fields.
+     */
+    public Map<String,Object> toMap() {
+        Map<String,Object> m = new LinkedHashMap<>();
+        m.put("sensorId", this.getSensorId());
+        m.put("count", this.getCount());
+        m.put("sum", this.getSum());
+        m.put("min", this.getMin());
+        m.put("max", this.getMax());
+        m.put("average", this.getAverage());
+        return m;
     }
 }

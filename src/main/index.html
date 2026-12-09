@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensor Network Health Monitoring Dashboard</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font and scrollbar style */
+        body { font-family: 'Inter', sans-serif; }
+        .data-table-scroll {
+            /* max-height set to 12.5rem to accommodate approximately 5 rows of data */
+            max-height: 12.5rem;
+            overflow-y: auto;
+            display:block;
+        }
+        .data-table th, .data-table td {
+            padding: 8px 12px;
+            /* Ensure text is left-aligned as requested */
+            text-align: left;
+        }
+
+        /* Toggle Button styling */
+        .toggle-switch {
+            position: relative;
+            display: inline-block;
+            width: 48px;
+            height: 24px;
+        }
+        .toggle-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 24px;
+        }
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+        input:checked + .slider {
+            background-color: #4f46e5; /* Indigo-600 */
+        }
+        input:checked + .slider:before {
+            transform: translateX(24px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 p-4 md:p-8">
+<div class="max-w-6xl mx-auto bg-white shadow-2xl rounded-xl p-6 md:p-10">
+
+    <h1 class="text-3xl font-bold text-indigo-700 mb-6 border-b-2 pb-3">Sensor Network Health Monitoring Dashboard</h1>
+
+    <!-- Error Message Box -->
+    <div id="error-message-box"
+         class="hidden p-4 mb-4 text-sm text-red-800 rounded-lg bg-red-50 dark:bg-red-900 dark:text-red-300"
+         role="alert">
+        <span class="font-bold">Connection Error:</span> <span id="error-text"></span>
+    </div>
+
+    <!-- Refresh Button & Status -->
+    <div class="flex items-center space-x-6 mb-8">
+        <button id="refresh"
+                class="px-6 py-2 bg-indigo-600 text-white font-semibold rounded-lg shadow-lg hover:bg-indigo-700 transition duration-150 transform hover:scale-[1.02]">
+            Refresh All Data
+        </button>
+        <span id="last" class="text-sm text-gray-600 italic">Last updated: Never</span>
+
+        <!-- Auto-Refresh Toggle -->
+        <div class="flex items-center space-x-2">
+            <span class="text-sm text-gray-700">Auto-refresh (5s):</span>
+            <label class="toggle-switch">
+                <input type="checkbox" id="auto-refresh-toggle" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
+
+    <!-- ROW 1: Highest Average (1) and System Average (2) - Equal Widths, Full Page Span -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+
+        <!-- SECTION 1: Highest Average Sensor -->
+        <div class="section p-5 bg-yellow-50 rounded-xl shadow-lg border-t-4 border-yellow-500">
+            <h2 class="text-xl font-semibold text-gray-800 mb-3">1. Highest Average Sensor</h2>
+            <div id="highest" class="text-sm space-y-2">
+                <div class="flex justify-between border-b pb-1">
+                    <span class="text-gray-600 font-medium">Sensor ID:</span>
+                    <span id="highest-id" class="text-yellow-800 font-bold">N/A</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-gray-600 font-medium">Average:</span>
+                    <span id="highest-avg" class="text-yellow-800 font-bold">N/A</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 2: System Average -->
+        <div class="section p-5 bg-green-50 rounded-xl shadow-lg border-t-4 border-green-500">
+            <h2 class="text-xl font-semibold text-gray-800 mb-3">2. System Average</h2>
+            <div id="system-average" class="text-center p-3">
+                <span class="text-4xl font-extrabold text-green-700">--</span>
+            </div>
+        </div>
+    </div>
+
+    <!--  ROW 2: Active Sensors (3) and Partition (4) - Equal Widths, Full Page Span -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+
+        <!-- SECTION 3: Active Sensors -->
+        <div class="section p-6 border rounded-xl shadow-lg bg-blue-50">
+            <h2 class="text-xl font-semibold text-gray-800 mb-4 border-b pb-2">3. Active Sensors </h2>
+            <div class="flex items-center space-x-4 mb-4">
+                <label class="text-gray-700 font-medium">Min Readings:</label>
+                <input id="mincount" value="1" type="number" min="1"
+                       class="border rounded-lg p-2 w-20 focus:ring-blue-500 focus:border-blue-500">
+                <button id="active-btn"
+                        class="px-4 py-2 bg-blue-600 text-white font-semibold rounded-lg shadow hover:bg-blue-700 transition duration-150">
+                    Apply Filter
+                </button>
+            </div>
+            <!-- Result Table -->
+            <div class="data-table-scroll border rounded-lg shadow-inner bg-white">
+                <table class="data-table min-w-full divide-y divide-gray-200">
+                    <thead class="bg-blue-100 sticky top-0">
+                    <tr>
+                        <th class="py-3 text-xs font-medium text-blue-800 uppercase tracking-wider">Active Sensor ID
+                        </th>
+                    </tr>
+                    </thead>
+                    <tbody id="active-result-body" class="text-sm">
+                    <tr>
+                        <td class="text-center py-3 text-gray-500">Click 'Apply Filter'</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- SECTION 4 : Partition by Variance -->
+        <div class="section p-6 border rounded-xl shadow-lg bg-purple-50">
+            <h2 class="text-xl font-semibold text-gray-800 mb-4 border-b pb-2">4. Variance Stability</h2>
+            <div class="flex items-center space-x-4 mb-4">
+                <label class="text-gray-700 font-medium">Threshold:</label>
+                <input id="threshold" value="20.0" type="number" step="0.1"
+                       class="border rounded-lg p-2 w-24 focus:ring-purple-500 focus:border-purple-500">
+                <button id="partition-btn"
+                        class="px-4 py-2 bg-purple-600 text-white font-semibold rounded-lg shadow hover:bg-purple-700 transition duration-150">
+                    Apply Filter
+                </button>
+            </div>
+            <!-- Results: Two tables side-by-side -->
+            <div class="flex space-x-4">
+                <!-- High Variance Table -->
+                <div class="flex-1">
+                    <h3 class="font-semibold text-purple-800 mb-2">High Variance</h3>
+                    <div class="data-table-scroll border rounded-lg shadow-inner bg-white">
+                        <table class="data-table min-w-full divide-y divide-gray-200">
+                            <thead class="bg-purple-100 sticky top-0">
+                            <tr>
+                                <th class="py-3 text-xs font-medium text-purple-800 uppercase tracking-wider">Sensor
+                                    ID
+                                </th>
+                            </tr>
+                            </thead>
+                            <tbody id="high-variance-body" class="text-sm">
+                            <tr>
+                                <td class="text-center py-3 text-gray-500">Awaiting data</td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <!-- Stable Table -->
+                <div class="flex-1">
+                    <h3 class="font-semibold text-purple-800 mb-2">Stable</h3>
+                    <div class="data-table-scroll border rounded-lg shadow-inner bg-white">
+                        <table class="data-table min-w-full divide-y divide-gray-200">
+                            <thead class="bg-purple-100 sticky top-0">
+                            <tr>
+                                <th class="py-3 text-xs font-medium text-purple-800 uppercase tracking-wider">Sensor
+                                    ID
+                                </th>
+                            </tr>
+                            </thead>
+                            <tbody id="stable-body" class="text-sm">
+                            <tr>
+                                <td class="text-center py-3 text-gray-500">Awaiting data</td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ROW 3: SECTION 5: All Sensor Statistics (5-Row Scroll) -->
+    <div class="section mb-10">
+        <h2 class="text-xl font-semibold text-gray-800 mb-4 border-l-4 border-indigo-500 pl-3">5. Aggregate Sensor Statistics</h2>
+        <div class="data-table-scroll border rounded-lg shadow-inner">
+            <table id="all-table" class="data-table min-w-full divide-y divide-gray-200">
+                <thead class="bg-indigo-100 sticky top-0">
+                <tr>
+                    <th class="py-3 text-xs font-medium text-indigo-800 uppercase tracking-wider">sensorId</th>
+                    <th class="py-3 text-xs font-medium text-indigo-800 uppercase tracking-wider">count</th>
+                    <th class="py-3 text-xs font-medium text-indigo-800 uppercase tracking-wider">sum</th>
+                    <th class="py-3 text-xs font-medium text-indigo-800 uppercase tracking-wider">min</th>
+                    <th class="py-3 text-xs font-medium text-indigo-800 uppercase tracking-wider">max</th>
+                    <th class="py-3 text-xs font-medium text-indigo-800 uppercase tracking-wider">average</th>
+                </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200 text-sm" id="all-table-body">
+                <tr>
+                    <td colspan="6" class="text-center py-4 text-gray-500">Press 'Refresh All Data' to load
+                        statistics.
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<script>
+// IMPORTANT: Per user request, API_BASE is set to localhost.
+const API_BASE = 'http://localhost:8080/api/health';
+
+const REFRESH_INTERVAL_MS = 5000; // 5 seconds
+let autoRefreshTimer = null;
+
+const errorMessageBox = document.getElementById('error-message-box');
+const errorText = document.getElementById('error-text');
+const refreshButton = document.getElementById('refresh');
+const autoRefreshToggle = document.getElementById('auto-refresh-toggle');
+
+const minCountInput = document.getElementById('mincount');
+const thresholdInput = document.getElementById('threshold');
+
+const activeResultBody = document.getElementById('active-result-body');
+const highVarianceBody = document.getElementById('high-variance-body');
+const stableBody = document.getElementById('stable-body');
+
+
+function showError(message) {
+    errorText.textContent = message;
+    errorMessageBox.classList.remove('hidden');
+    // Hide the error after 8 seconds
+    setTimeout(() => errorMessageBox.classList.add('hidden'), 8000);
+}
+
+async function fetchJson(path) {
+  const res = await fetch(path, {cache: "no-store"});
+  if (!res.ok) {
+    throw new Error('HTTP ' + res.status + ' response from ' + path);
+  }
+  return res.json();
+}
+
+/**
+ * Utility function to render a list of sensor IDs into a single-column table body.
+ */
+function renderSensorIdTable(tbodyElement, sensorList, emptyMessage) {
+    tbodyElement.innerHTML = '';
+    const safeList = sensorList || [];
+
+    if (safeList.length > 0) {
+        safeList.forEach(item => {
+            const sensorId = item.sensorId;
+            if (sensorId) {
+                const tr = document.createElement('tr');
+                const td = document.createElement('td');
+                td.textContent = sensorId;
+                td.classList.add('py-2', 'px-4', 'font-mono', 'text-gray-700', 'text-center');
+                tr.appendChild(td);
+                tbodyElement.appendChild(tr);
+            }
+        });
+    } else {
+        tbodyElement.innerHTML = `<tr><td class="text-center py-3 text-gray-500">${emptyMessage}</td></tr>`;
+    }
+}
+
+/**
+ * Refreshes the Active Sensors table (Section 3).
+ */
+async function refreshActiveSensors() {
+    const min = minCountInput.value;
+    activeResultBody.innerHTML = '<tr><td class="text-center py-3 text-blue-400">Fetching...</td></tr>';
+    errorMessageBox.classList.add('hidden');
+
+    try {
+      const data = await fetchJson(API_BASE + '/active?min=' + encodeURIComponent(min));
+      renderSensorIdTable(activeResultBody, data, 'No sensors met the minimum count.');
+    } catch (e) {
+      showError('Failed to get active sensors. Error: ' + e.message);
+      renderSensorIdTable(activeResultBody, [], 'Error loading data.');
+    }
+}
+
+/**
+ * Refreshes the Variance Stability tables (Section 4).
+ */
+async function refreshPartition() {
+    const thr = thresholdInput.value;
+
+    highVarianceBody.innerHTML = '<tr><td class="text-center py-3 text-purple-400">Fetching...</td></tr>';
+    stableBody.innerHTML = '<tr><td class="text-center py-3 text-purple-400">Fetching...</td></tr>';
+    errorMessageBox.classList.add('hidden');
+
+    try {
+      const data = await fetchJson(API_BASE + '/partition?threshold=' + encodeURIComponent(thr));
+
+      const highVarianceSensors = data.high_variance || [];
+      const stableSensors = data.stable || [];
+
+      renderSensorIdTable(highVarianceBody, highVarianceSensors, 'All sensors were stable.');
+      renderSensorIdTable(stableBody, stableSensors, 'All sensors had high variance.');
+
+    } catch (e) {
+      showError('Failed to partition data. Error: ' + e.message);
+      renderSensorIdTable(highVarianceBody, [], 'Error loading data.');
+      renderSensorIdTable(stableBody, [], 'Error loading data.');
+    }
+}
+
+/**
+ * Fetches all primary dashboard data and calls secondary refresh functions.
+ * @param {boolean} isManual - True if the refresh was triggered by a user click.
+ */
+async function refreshAll(isManual = false) {
+    // If manually clicked, stop the auto-refresh timer to prevent it firing during fetch,
+    // then immediately restart it when the fetch is done, as long as the toggle is ON.
+    if (isManual && autoRefreshTimer) {
+        stopAutoRefresh();
+    }
+
+    // Disable button to prevent double-click during fetch
+    refreshButton.disabled = true;
+    refreshButton.classList.add('opacity-50', 'cursor-not-allowed');
+
+    // Clear old errors and set loading state for main tables
+    errorMessageBox.classList.add('hidden');
+    const tbody = document.getElementById('all-table-body');
+    tbody.innerHTML = '<tr><td colspan="6" class="text-center py-4 text-gray-400 font-medium">Fetching data...</td></tr>';
+
+    // Set placeholders for info cards
+    document.getElementById('highest-id').textContent = 'Loading...';
+    document.getElementById('highest-avg').textContent = 'Loading...';
+    document.querySelector('#system-average span').textContent = '...';
+
+    try {
+        // --- PRIMARY DATA FETCH (Sections 1, 2, 5) ---
+        const all = await fetchJson(API_BASE + '/all');
+        tbody.innerHTML = '';
+        all.forEach(row => {
+            const tr = document.createElement('tr');
+            // Prepare data, ensuring correct formatting
+            const fields = [
+                row.sensorId,
+                row.count,
+                row.sum.toFixed(2),
+                row.min.toFixed(2),
+                row.max.toFixed(2),
+                row.average.toFixed(2)
+            ];
+
+            fields.forEach(value => {
+                const td = document.createElement('td');
+                td.textContent = value;
+                td.classList.add('py-2', 'px-4', 'text-gray-800');
+                tr.appendChild(td);
+            });
+            tbody.appendChild(tr);
+        });
+
+        const top = await fetchJson(API_BASE + '/highest-average');
+        document.getElementById('highest-id').textContent = top.sensorId || 'N/A';
+        document.getElementById('highest-avg').textContent = top.average ? top.average.toFixed(2) : 'N/A';
+
+        const sys = await fetchJson(API_BASE + '/system-average');
+        const averageValue = sys.system_average;
+
+        if (typeof averageValue === 'number') {
+            document.querySelector('#system-average span').textContent = averageValue.toFixed(2);
+        } else {
+            document.querySelector('#system-average span').textContent = 'N/A';
+        }
+
+        document.getElementById('last').textContent = 'Last updated: ' + new Date().toLocaleTimeString();
+
+        // --- SECONDARY DATA REFRESH (Sections 3, 4) ---
+        await refreshActiveSensors();
+        await refreshPartition();
+
+    } catch (e) {
+        console.error(e);
+        tbody.innerHTML = '<tr><td colspan="6" class="text-center py-4 text-red-500 font-medium">Error loading data. See console for details.</td></tr>';
+        showError('Could not fetch main dashboard data. Ensure your server is running and accessible on localhost:8080. Error: ' + e.message);
+    } finally {
+        // Re-enable button
+        refreshButton.disabled = false;
+        refreshButton.classList.remove('opacity-50', 'cursor-not-allowed');
+
+        // Restart auto-refresh if it was manual and the toggle is still checked
+        if (isManual && autoRefreshToggle.checked) {
+            startAutoRefresh();
+        }
+    }
+}
+
+/**
+ * Starts the auto-refresh timer.
+ */
+function startAutoRefresh() {
+    if (autoRefreshTimer === null) {
+        autoRefreshTimer = setInterval(() => {
+            // Pass false for isManual when called by the interval
+            refreshAll(false);
+        }, REFRESH_INTERVAL_MS);
+    }
+}
+
+/**
+ * Stops the auto-refresh timer.
+ */
+function stopAutoRefresh() {
+    if (autoRefreshTimer !== null) {
+        clearInterval(autoRefreshTimer);
+        autoRefreshTimer = null;
+    }
+}
+
+// --- Event Handlers and Initialization ---
+
+// Attach event listener for manual refresh (triggers auto-refresh reset/restart)
+refreshButton.addEventListener('click', () => refreshAll(true));
+
+// Update the click handlers for the filter buttons to use the new refresh functions
+document.getElementById('active-btn').addEventListener('click', refreshActiveSensors);
+document.getElementById('partition-btn').addEventListener('click', refreshPartition);
+
+// Attach event listener for the toggle button
+autoRefreshToggle.addEventListener('change', (e) => {
+    if (e.target.checked) {
+        // If turned ON, start the timer and immediately refresh once
+        startAutoRefresh();
+        refreshAll(false);
+    } else {
+        // If turned OFF, stop the timer
+        stopAutoRefresh();
+    }
+});
+
+// Initial load and start auto-refresh loop
+refreshAll(false);
+startAutoRefresh();
+</script>
+</body>
+</html>

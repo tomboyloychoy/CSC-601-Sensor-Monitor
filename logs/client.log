@@ -128,3 +128,203 @@
 2026-12-09 11:54:38.036 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=4039ms
 2026-12-09 11:54:40.085 WARN  client.SensorClient - event=retry_connection retryCount=3 delayMs=2000 error=Connection refused: connect
 2026-12-09 11:54:40.086 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2049ms
+2026-12-09 14:38:27.515 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:27.515 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:27.515 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:27.515 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:27.515 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:27.518 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=98.0 timestamp=1796845107502
+2026-12-09 14:38:27.518 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=72.0 timestamp=1796845107502
+2026-12-09 14:38:27.518 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=57.0 timestamp=1796845107502
+2026-12-09 14:38:27.518 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=39.0 timestamp=1796845107502
+2026-12-09 14:38:27.518 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=64.0 timestamp=1796845107502
+2026-12-09 14:38:27.529 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=26
+2026-12-09 14:38:27.529 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=26
+2026-12-09 14:38:27.529 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=26
+2026-12-09 14:38:27.529 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=26
+2026-12-09 14:38:27.530 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=27
+2026-12-09 14:38:27.530 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=27ms
+2026-12-09 14:38:27.530 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=27ms
+2026-12-09 14:38:27.530 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=27ms
+2026-12-09 14:38:27.530 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=27ms
+2026-12-09 14:38:27.530 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=27ms
+2026-12-09 14:38:28.532 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:28.532 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:28.532 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:28.532 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:28.532 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:28.532 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=1.0 timestamp=1796845108531
+2026-12-09 14:38:28.532 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=18.0 timestamp=1796845108531
+2026-12-09 14:38:28.532 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=43.0 timestamp=1796845108532
+2026-12-09 14:38:28.533 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=57.0 timestamp=1796845108532
+2026-12-09 14:38:28.533 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=98.0 timestamp=1796845108532
+2026-12-09 14:38:28.534 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=1
+2026-12-09 14:38:28.534 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=2
+2026-12-09 14:38:28.534 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=2
+2026-12-09 14:38:28.534 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=1ms
+2026-12-09 14:38:28.534 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:38:28.534 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:38:28.534 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=1
+2026-12-09 14:38:28.535 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:38:28.535 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=2
+2026-12-09 14:38:28.535 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:38:29.536 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:29.536 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:29.536 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:29.536 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:29.535 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:29.537 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=23.0 timestamp=1796845109535
+2026-12-09 14:38:29.537 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=60.0 timestamp=1796845109536
+2026-12-09 14:38:29.537 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=1.0 timestamp=1796845109535
+2026-12-09 14:38:29.538 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=73.0 timestamp=1796845109535
+2026-12-09 14:38:29.538 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=97.0 timestamp=1796845109535
+2026-12-09 14:38:29.538 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=3
+2026-12-09 14:38:29.538 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=1
+2026-12-09 14:38:29.539 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=4ms
+2026-12-09 14:38:29.539 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:38:29.539 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=4
+2026-12-09 14:38:29.539 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=4
+2026-12-09 14:38:29.539 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=4ms
+2026-12-09 14:38:29.539 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=4ms
+2026-12-09 14:38:29.539 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=4
+2026-12-09 14:38:29.539 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=4ms
+2026-12-09 14:38:30.540 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:30.541 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:30.541 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:30.540 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:30.541 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:30.542 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=7.0 timestamp=1796845110539
+2026-12-09 14:38:30.542 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=15.0 timestamp=1796845110540
+2026-12-09 14:38:30.542 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=11.0 timestamp=1796845110539
+2026-12-09 14:38:30.542 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=9.0 timestamp=1796845110539
+2026-12-09 14:38:30.542 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=74.0 timestamp=1796845110539
+2026-12-09 14:38:30.543 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=4
+2026-12-09 14:38:30.544 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=5ms
+2026-12-09 14:38:30.544 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=5
+2026-12-09 14:38:30.544 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=3
+2026-12-09 14:38:30.544 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=5ms
+2026-12-09 14:38:30.544 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=3ms
+2026-12-09 14:38:30.545 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=6
+2026-12-09 14:38:30.545 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=6ms
+2026-12-09 14:38:30.545 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=6
+2026-12-09 14:38:30.545 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=6ms
+2026-12-09 14:38:31.545 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:31.545 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:31.545 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:31.545 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=7.0 timestamp=1796845111545
+2026-12-09 14:38:31.546 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=47.0 timestamp=1796845111545
+2026-12-09 14:38:31.546 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=10.0 timestamp=1796845111545
+2026-12-09 14:38:31.546 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:31.546 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:38:31.546 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=47.0 timestamp=1796845111546
+2026-12-09 14:38:31.546 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=11.0 timestamp=1796845111546
+2026-12-09 14:38:31.547 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=2
+2026-12-09 14:38:31.547 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=2
+2026-12-09 14:38:31.547 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:38:31.547 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:38:31.547 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=0
+2026-12-09 14:38:31.547 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=2
+2026-12-09 14:38:31.547 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=0ms
+2026-12-09 14:38:31.548 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=3ms
+2026-12-09 14:38:31.548 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=1
+2026-12-09 14:38:31.548 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=1ms
+2026-12-09 14:41:24.732 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:24.732 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:24.732 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:24.732 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:24.732 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:24.735 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=44.0 timestamp=1796845284720
+2026-12-09 14:41:24.735 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=11.0 timestamp=1796845284720
+2026-12-09 14:41:24.735 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=41.0 timestamp=1796845284720
+2026-12-09 14:41:24.735 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=76.0 timestamp=1796845284720
+2026-12-09 14:41:24.735 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=7.0 timestamp=1796845284720
+2026-12-09 14:41:24.744 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=24
+2026-12-09 14:41:24.744 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=24
+2026-12-09 14:41:24.745 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=24
+2026-12-09 14:41:24.745 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=24ms
+2026-12-09 14:41:24.745 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=24ms
+2026-12-09 14:41:24.745 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=24ms
+2026-12-09 14:41:24.745 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=24
+2026-12-09 14:41:24.745 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=24
+2026-12-09 14:41:24.745 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=24ms
+2026-12-09 14:41:24.745 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=24ms
+2026-12-09 14:41:25.747 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:25.748 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:25.747 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:25.749 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:25.749 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:25.749 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=79.0 timestamp=1796845285747
+2026-12-09 14:41:25.750 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=8.0 timestamp=1796845285747
+2026-12-09 14:41:25.750 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=90.0 timestamp=1796845285747
+2026-12-09 14:41:25.750 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=46.0 timestamp=1796845285747
+2026-12-09 14:41:25.750 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=40.0 timestamp=1796845285747
+2026-12-09 14:41:25.751 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=4
+2026-12-09 14:41:25.751 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=4ms
+2026-12-09 14:41:25.751 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=4
+2026-12-09 14:41:25.752 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=5ms
+2026-12-09 14:41:25.752 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=5
+2026-12-09 14:41:25.752 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=5ms
+2026-12-09 14:41:25.752 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=5
+2026-12-09 14:41:25.752 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=5ms
+2026-12-09 14:41:25.752 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=5
+2026-12-09 14:41:25.752 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=5ms
+2026-12-09 14:41:26.753 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:26.753 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:26.753 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:26.753 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:26.753 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:26.754 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=22.0 timestamp=1796845286752
+2026-12-09 14:41:26.754 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=77.0 timestamp=1796845286752
+2026-12-09 14:41:26.754 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=34.0 timestamp=1796845286752
+2026-12-09 14:41:26.754 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=25.0 timestamp=1796845286753
+2026-12-09 14:41:26.755 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=90.0 timestamp=1796845286753
+2026-12-09 14:41:26.756 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=4
+2026-12-09 14:41:26.756 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=4ms
+2026-12-09 14:41:26.756 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=4
+2026-12-09 14:41:26.757 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=5ms
+2026-12-09 14:41:26.757 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=5
+2026-12-09 14:41:26.757 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=5ms
+2026-12-09 14:41:26.758 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=5
+2026-12-09 14:41:26.759 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=6ms
+2026-12-09 14:41:26.760 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=7
+2026-12-09 14:41:26.761 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=8ms
+2026-12-09 14:41:27.759 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:27.759 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:27.760 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:27.760 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:27.760 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=3.0 timestamp=1796845287759
+2026-12-09 14:41:27.761 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=21.0 timestamp=1796845287759
+2026-12-09 14:41:27.761 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=28.0 timestamp=1796845287758
+2026-12-09 14:41:27.761 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=39.0 timestamp=1796845287760
+2026-12-09 14:41:27.762 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=2
+2026-12-09 14:41:27.762 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:41:27.763 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:27.763 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=3
+2026-12-09 14:41:27.763 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=84.0 timestamp=1796845287763
+2026-12-09 14:41:27.763 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=5
+2026-12-09 14:41:27.763 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=3ms
+2026-12-09 14:41:27.763 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=5ms
+2026-12-09 14:41:27.764 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=3
+2026-12-09 14:41:27.764 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=3ms
+2026-12-09 14:41:27.764 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=0
+2026-12-09 14:41:27.764 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=0ms
+2026-12-09 14:41:28.764 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:28.764 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:28.765 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-3 value=62.0 timestamp=1796845288764
+2026-12-09 14:41:28.765 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-2 value=60.0 timestamp=1796845288764
+2026-12-09 14:41:28.765 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:28.765 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:28.765 INFO  client.SensorClient - event=connection_attempt ip=192.168.0.62 port=9090
+2026-12-09 14:41:28.765 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-5 value=33.0 timestamp=1796845288765
+2026-12-09 14:41:28.765 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-4 value=75.0 timestamp=1796845288765
+2026-12-09 14:41:28.765 INFO  client.SensorClient - event=data_sent sensorId=SENSOR-1 value=34.0 timestamp=1796845288765
+2026-12-09 14:41:28.766 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=1
+2026-12-09 14:41:28.766 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=1
+2026-12-09 14:41:28.767 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=1
+2026-12-09 14:41:28.767 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:41:28.767 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=1
+2026-12-09 14:41:28.767 INFO  client.SensorClient - event=ack_received response=OK roundTripMs=1
+2026-12-09 14:41:28.767 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=1ms
+2026-12-09 14:41:28.767 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=2ms
+2026-12-09 14:41:28.767 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=1ms
+2026-12-09 14:41:28.767 INFO  client.SensorClient - event=connection_closed ip=192.168.0.62 port=9090 duration=1ms

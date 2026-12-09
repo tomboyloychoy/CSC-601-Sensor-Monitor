@@ -1,0 +1,158 @@
+2026-12-09 14:38:13.925 INFO  gateway.api.RestServer - event=rest_api_started port=8080 timestamp=1796845093924
+2026-12-09 14:38:52.839 INFO  gateway.api.RestServer - event=rest_api_stopped timestamp=1796845132839
+2026-12-09 14:39:37.680 INFO  gateway.api.RestServer - event=rest_api_started port=8080 timestamp=1796845177679
+2026-12-09 14:39:55.996 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:39:56.001 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:39:56.010 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:39:56.012 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:00.957 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:00.958 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:00.962 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:00.962 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:02.228 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/partition
+2026-12-09 14:40:02.231 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/partition status=200
+2026-12-09 14:40:05.956 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:05.956 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:05.959 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:05.959 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:10.957 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:10.958 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:10.965 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:10.966 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:15.969 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:15.969 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:15.973 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:15.973 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:20.965 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:20.967 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:20.971 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:20.972 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:25.965 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:25.966 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:25.969 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:25.969 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:30.958 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:30.958 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:30.962 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:30.962 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:35.973 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:35.973 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:35.976 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:35.976 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:40.973 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:40.973 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:40.976 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:40.976 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:45.973 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:45.973 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:45.980 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:45.981 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:50.966 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:50.967 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:50.973 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:50.973 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:40:55.976 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:40:55.980 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:40:55.984 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:40:55.984 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:41:00.964 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:00.965 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:00.966 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:00.967 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:41:05.968 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:05.971 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:05.974 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:05.975 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:41:10.970 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:10.971 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:10.972 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:10.972 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:41:15.961 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:15.961 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:15.963 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:15.963 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:41:16.692 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:16.694 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:20.967 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:20.967 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:20.970 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:20.970 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=204
+2026-12-09 14:41:25.960 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:25.960 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:25.963 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:25.963 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=200
+2026-12-09 14:41:25.965 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/system-average
+2026-12-09 14:41:25.971 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/system-average status=200
+2026-12-09 14:41:25.984 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:25.985 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:25.987 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/partition
+2026-12-09 14:41:25.987 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/partition status=200
+2026-12-09 14:41:30.788 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/partition
+2026-12-09 14:41:30.789 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/partition status=200
+2026-12-09 14:41:30.962 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:30.964 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:30.966 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:30.967 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=200
+2026-12-09 14:41:30.970 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/system-average
+2026-12-09 14:41:30.970 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/system-average status=200
+2026-12-09 14:41:30.972 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:30.972 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:30.974 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/partition
+2026-12-09 14:41:30.974 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/partition status=200
+2026-12-09 14:41:35.038 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:35.038 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:35.967 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:35.968 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:35.970 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:35.971 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=200
+2026-12-09 14:41:35.972 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/system-average
+2026-12-09 14:41:35.972 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/system-average status=200
+2026-12-09 14:41:35.973 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:35.974 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:35.975 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/partition
+2026-12-09 14:41:35.976 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/partition status=200
+2026-12-09 14:41:37.885 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:37.885 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:40.965 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:40.965 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:40.967 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:40.967 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=200
+2026-12-09 14:41:40.968 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/system-average
+2026-12-09 14:41:40.969 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/system-average status=200
+2026-12-09 14:41:40.970 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:40.971 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:40.975 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/partition
+2026-12-09 14:41:40.975 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/partition status=200
+2026-12-09 14:41:45.969 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:45.969 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:45.971 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:45.971 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=200
+2026-12-09 14:41:45.977 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/system-average
+2026-12-09 14:41:45.980 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/system-average status=200
+2026-12-09 14:41:45.984 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:45.985 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:45.987 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/partition
+2026-12-09 14:41:45.988 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/partition status=200
+2026-12-09 14:41:50.964 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:50.965 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:50.967 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:50.967 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=200
+2026-12-09 14:41:50.971 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/system-average
+2026-12-09 14:41:50.971 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/system-average status=200
+2026-12-09 14:41:50.973 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:50.973 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:50.974 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/partition
+2026-12-09 14:41:50.975 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/partition status=200
+2026-12-09 14:41:52.313 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:52.313 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:55.970 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/all
+2026-12-09 14:41:55.972 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/all status=200
+2026-12-09 14:41:55.976 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/highest-average
+2026-12-09 14:41:55.977 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/highest-average status=200
+2026-12-09 14:41:55.981 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/system-average
+2026-12-09 14:41:55.981 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/system-average status=200
+2026-12-09 14:41:55.983 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/active
+2026-12-09 14:41:55.984 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/active status=200
+2026-12-09 14:41:55.986 INFO  gateway.api.ApiController - event=rest_request_received path=/api/health/partition
+2026-12-09 14:41:55.986 INFO  gateway.api.ApiController - event=rest_response_sent path=/api/health/partition status=200
+2026-12-09 14:41:57.954 INFO  gateway.api.RestServer - event=rest_api_stopped timestamp=1796845317954
