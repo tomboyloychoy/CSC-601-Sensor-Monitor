@@ -14,6 +14,7 @@ import java.io.*;
 import java.net.Socket;
 import java.time.Duration;
 import java.time.Instant;
+import java.util.Collection;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
@@ -112,7 +113,7 @@ public class GatewayHandler implements Runnable {
             logger.error("event={} ip={} port={} data={}", Events.PROCESSING_ERROR, clientHost, clientPort, json, e);
         } finally {
             Duration duration = Duration.between(start, Instant.now());
-            logger.info("event={} ip={} port={} duration={}ms", Events.CONNECTION_CLOSE, clientHost, clientPort, duration.toMillis());
+            logger.info("event={} ip={} port={} duration={}ms", Events.CONNECTION_CLOSED, clientHost, clientPort, duration.toMillis());
             try {
                 clientSocket.close();
             } catch (IOException e) {
@@ -122,11 +123,11 @@ public class GatewayHandler implements Runnable {
     }
 
     public static void aggregateData(SensorData data) {
-        aggregates.computeIfAbsent(data.getSensorId(), n -> new AggregateRecord()).update(data.getValue());
+        aggregates.computeIfAbsent(data.getSensorId(), sensorId -> new AggregateRecord(sensorId)).update(data.getValue());
     }
 
-    public static Map<String, AggregateRecord> getAggregatesSnapshot() {
-        return Collections.unmodifiableMap(new HashMap<>(aggregates));
+    public static Collection<AggregateRecord> getAggregatesSnapshot() {
+        return Collections.unmodifiableCollection(aggregates.values());
     }
 
   

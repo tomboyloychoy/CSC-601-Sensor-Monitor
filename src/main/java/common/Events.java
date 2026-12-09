@@ -15,32 +15,71 @@ public final class Events {
     // GATEWAY EVENTS
     // ==========================
 
+    // Server lifecycle events
+    //-----------------------
+    /** Event: Gateway Server started (port) */
+    public static final String SERVER_STARTED = "server_started";
+
+    /** Event: Gateway Server shutdown sequence started (timestamp) */
+    public static final String SHUTDOWN_INITIATED = "shutdown_initiated";
+
+    /** Event: Gateway Server shutdown sequence completed (timestamp) */
+    public static final String SHUTDOWN_COMPLETE = "shutdown_complete";
+
+    /** Event: Gateway Server shutdown sequence completed (timestamp, reason) */
+    public static final String SERVER_ERROR = "server_error";
+
+
+    // Server events
+    //-----------------------
     /** Event: TCP connection opened (ip, port, timestamp) */
     public static final String CONNECTION_OPENED = "connection_opened";
 
-    /** Event: Sensor data received (sensorId, value, timestamp) */
-    public static final String DATA_RECEIVED = "data_received";
-
-    /** Event: Sensor data validated successfully (sensorId, value) */
-    public static final String DATA_VALIDATED = "data_validated";
-
-    /** Event: Sensor data successfully aggregated (sensorId, value) */
-    public static final String DATA_AGGREGATED = "data_aggregated";
-
-    /** Event: Validation failed (sensorId, reason) */
-    public static final String DATA_REJECTED = "data_rejected";
-
-    /** Event: Unexpected error during processing (ip, port, data-string) */
+    /** Event: Connection closed (ip, port, durationMs) */
+    public static final String CONNECTION_CLOSED = "connection_closed";
+    /** Event: Unexpected error during server processing (ip, port, data-string, error, timestamp) or (error, timestamp, exception)*/
     public static final String PROCESSING_ERROR = "processing_error";
 
-    /** Event: TCP connection closed (ip, port, duration) */
-    public static final String CONNECTION_CLOSE = "connection_close";
 
-    /** Event: Gateway shutdown initiated */
-    public static final String SHUTDOWN_INITIATED = "shutdown_initiated";
+    // Data handling events
+    //-----------------------
+    /** Event: Sensor data received (sensorId, value, timestamp) */
+    public static final String DATA_RECEIVED = "data_received";
+    /** Event: Sensor data validated successfully (sensorId, value, timestamp) */
+    public static final String DATA_VALIDATED = "data_validated";
+    /** Event: Validation failed (sensorId, reason) */
+    public static final String DATA_REJECTED = "data_rejected";
+    /** Event: Sensor data aggregated (sensorId, count, min, max, avg) */
+    public static final String DATA_AGGREGATED = "data_aggregated";
 
-    /** Event: Gateway shutdown completed */
-    public static final String SHUTDOWN_COMPLETED = "shutdown_completed";
+
+    // Health monitor events
+    //-----------------------
+    /** Event: Starting health monitor (interval_seconds, timestamp) */
+    public static final String HEALTH_MONITOR_STARTED = "health_monitor_started";
+
+    /** Event: Stopping health monitor (timestamp) */
+    public static final String HEALTH_MONITOR_STOPPED = "health_monitor_stopped";
+
+    /** Event: Sensor health - Per Sensor statistics snapshot (sensorId, count, min, max, average, timestamp) */
+    public static final String SENSOR_STATISTICS = "sensor_statistics";
+
+    /** Event: Sensor health - Overall system health snapshot(total_sensors, total_readings, system_average, timestamp) */
+    public static final String HEALTH_SNAPSHOT = "health_snapshot";
+
+    /** Event: Sensor health - Sensor with the highest average (sensorId, average, timestamp) */
+    public static final String HIGHEST_AVERAGE_SENSOR = "highest_average_sensor";
+
+    /** Event: Sensor health - Active sensor with min number of readings (event, count, timestamp) */
+    public static final String ACTIVE_SENSORS = "active_sensors";
+
+    /** Event: Sensor health - Sensor reading variance threshold partition (event, stable_count, high_variance_count, timestamp) */
+    public static final String VARIANCE_PARTITION = "variance_partition";
+
+
+
+
+
     // ==========================
     // CLIENT EVENTS
     // ==========================
@@ -48,7 +87,7 @@ public final class Events {
     /** Event: Attempting connection to gateway (ip, port) */
     public static final String CONNECTION_ATTEMPT = "connection_attempt";
 
-    /** Event: Retrying connection after failure (retryCount, delayMs) */
+    /** Event: Retrying connection after failure (sensorId, retryCount, delayMs) */
     public static final String RETRY_CONNECTION = "retry_connection";
 
     /** Event: Data successfully sent (sensorId, value, timestamp) */
@@ -56,4 +95,10 @@ public final class Events {
 
     /** Event: Acknowledgment received (response, roundTripMs) */
     public static final String ACK_RECEIVED = "ack_received";
+
+
+
+
+
+
 }

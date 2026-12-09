@@ -1,4 +1,5 @@
 package model;
+import java.util.Objects;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.DoubleAdder;
 
@@ -8,6 +9,20 @@ public class AggregateRecord {
 
     private volatile double min = Double.MAX_VALUE;
     private volatile double max = Double.MIN_VALUE;
+
+    private final String sensorId;
+
+    public AggregateRecord(String sensorId) {
+        this.sensorId = Objects.requireNonNull(sensorId);
+    }
+
+    public String getSensorId() {
+        return sensorId;
+    }
+
+    public double getSum() {
+        return sum.sum();
+    }
 
     public void update(double value) {
         // perform atomic increment for count
@@ -20,6 +35,7 @@ public class AggregateRecord {
         min = Math.min(min, value);
         max = Math.max(max, value);        
     }
+
     public int getCount() { 
         return count.get();
         }
@@ -40,9 +56,13 @@ public class AggregateRecord {
 
     @Override
     public String toString() {
-    return "{count=" + getCount()
-    + ", min=" + getMin()
-    + ", max=" + getMax()
-    + ", avg=" + String.format("%.2f", getAverage()) + "}";
+        return "AggregateRecord{" +
+            "sensorId='" + sensorId + '\'' +
+            ", count=" + getCount() +
+            ", sum=" + getSum() +
+            ", min=" + getMin() +
+            ", max=" + getMax() +
+            ", avg=" + getAverage() +
+            '}';
     }
 }

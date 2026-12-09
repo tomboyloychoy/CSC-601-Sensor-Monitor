@@ -114,7 +114,7 @@ public class SensorClient {
                 }
             } finally {
                 long durationMs = Duration.between(start, Instant.now()).toMillis();
-                logger.info("event={} ip={} port={} duration={}ms", Events.CONNECTION_CLOSE, GATEWAY_IP, GATEWAY_PORT, durationMs);
+                logger.info("event={} ip={} port={} duration={}ms", Events.CONNECTION_CLOSED, GATEWAY_IP, GATEWAY_PORT, durationMs);
                 
             }
         }

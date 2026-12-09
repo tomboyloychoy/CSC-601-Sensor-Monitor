@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 import model.AggregateRecord;
 import model.SensorData;
 
-import java.util.Map;
+import java.util.Collection;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -13,33 +13,45 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 public class GatewayHandlerTest {
     @Test
     void testAggregateDataCreatesNewRecord() {
-        SensorData data = new SensorData("S1", 25.0, System.currentTimeMillis());
+        String sensorId = "S1_CREATE";
+        SensorData data = new SensorData(sensorId, 25.0, System.currentTimeMillis());
 
         GatewayHandler.aggregateData(data);
 
-        Map<String, AggregateRecord> aggregates = GatewayHandler.getAggregatesSnapshot();
+        Collection<AggregateRecord> aggregates = GatewayHandler.getAggregatesSnapshot();
 
-        assertTrue(aggregates.containsKey("S1"));
+        assertTrue(aggregates.stream()
+                .anyMatch(record -> record.getSensorId().equals(sensorId)));
     }
 
     @Test
     void testAggregateDataUpdatesExisting() {
-        SensorData data = new SensorData("S1", 25.0, System.currentTimeMillis());
+        String sensorId = "S1_UPDATE";
+        SensorData data = new SensorData(sensorId, 25.0, System.currentTimeMillis());
         int initialCount = GatewayHandler.getAggregatesSnapshot()
-                .getOrDefault("S1", new AggregateRecord())
-                .getCount();
+                .stream()
+                .filter(record -> record.getSensorId().equals(sensorId))
+                .mapToInt(record -> record.getCount())
+                .findFirst()
+                .orElse(0);
 
         GatewayHandler.aggregateData(data);
         GatewayHandler.aggregateData(data);
         GatewayHandler.aggregateData(data);
 
-        assertEquals(initialCount + 3, GatewayHandler.getAggregatesSnapshot().get("S1").getCount());
+        AggregateRecord updatedRecord = GatewayHandler.getAggregatesSnapshot().stream()
+                .filter(record -> record.getSensorId().equals(sensorId))
+                .findFirst()
+                .orElseThrow();
+
+        assertEquals(initialCount + 3, updatedRecord.getCount());
     }
 
     @Test
     void testGetAggregatesSnapshotUnmodifiable() {
-        Map<String, AggregateRecord> snapshot = GatewayHandler.getAggregatesSnapshot();
+        Collection<AggregateRecord> snapshot = GatewayHandler.getAggregatesSnapshot();
 
-        assertThrows(UnsupportedOperationException.class,() -> snapshot.put("S2", new AggregateRecord()));
+        assertThrows(UnsupportedOperationException.class,
+                () -> snapshot.add(new AggregateRecord("S1_SNAPSHOT")));
     }
 }

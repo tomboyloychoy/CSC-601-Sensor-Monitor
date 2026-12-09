@@ -5,8 +5,10 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.io.IOException;
+import java.net.InetAddress;
 import java.net.ServerSocket;
 import java.net.Socket;
+import java.net.UnknownHostException;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
@@ -28,8 +30,9 @@ import java.util.concurrent.TimeUnit;
 public class GatewayServer {
 
     private static final Logger logger = LoggerFactory.getLogger(GatewayServer.class);
-    private static final int THREAD_COUNT = Runtime.getRuntime().availableProcessors() * 2;
+    private static final int THREAD_COUNT = Math.max(2, Runtime.getRuntime().availableProcessors() * 2);
     private final ExecutorService executor = Executors.newFixedThreadPool(THREAD_COUNT);
+    private final HealthMonitor healthMonitor = new HealthMonitor();
     private static volatile boolean running = true;
 
     // Server Configuration Details
@@ -61,9 +64,13 @@ public class GatewayServer {
          * */
         String serverIp = "0.0.0.0";
         try (ServerSocket serverSocket = new ServerSocket(PORT)) {
-            serverIp = serverSocket.getInetAddress().getHostAddress();
-            logger.info("event={} ip={} port={} timestamp={}", Events.CONNECTION_OPENED, serverIp, PORT, System.currentTimeMillis());
+            try {
+                serverIp = InetAddress.getLocalHost().getHostAddress();
+            } catch (UnknownHostException ignored) {} 
+            
+            logger.info("event={} ip={} port={} timestamp={}", Events.SERVER_STARTED, serverIp, PORT, System.currentTimeMillis());
 
+            healthMonitor.startPeriodicHealthCheck();
             addShutdownHook();
 
             while (running) {
@@ -83,6 +90,7 @@ public class GatewayServer {
         Runtime.getRuntime().addShutdownHook(new Thread(() -> {
             logger.info("event={} message=Server shutting down gracefully", Events.SHUTDOWN_INITIATED);
             running = false;
+            healthMonitor.stopHealthCheck();
             // TODO:
             // use try-catch
             // call executor’s shutdown
@@ -98,7 +106,7 @@ public class GatewayServer {
             } catch (InterruptedException e) {
                 executor.shutdownNow();
             }
-            logger.info("event={} message=All tasks terminated", Events.SHUTDOWN_COMPLETED);
+            logger.info("event={} message=All tasks terminated", Events.SHUTDOWN_COMPLETE);
         }));
     }
 }
